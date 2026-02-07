@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary and Secondary -->
+    <color name="colorPrimary">#FBA834</color>
+    <color name="colorSecondary">#10375C</color>
+    <color name="text">#000000</color>
+    <color name="purple">#FBA834</color>
+    <color name="softyellow">#FFF9C4</color>
+
+
+    <!-- Accent and Functional -->
+    <color name="colorAccent">#FFD54F</color> <!-- Golden Yellow -->
+    <color name="colorSuccess">#66BB6A</color> <!-- Mint Green -->
+    <color name="colorError">#E57373</color> <!-- Soft Red -->
+
+    <!-- Text -->
+    <color name="colorTextPrimary">#212121</color> <!-- Deep Charcoal -->
+    <color name="colorTextSecondary">#757575</color> <!-- Light Charcoal -->
+
+    <!-- Background -->
+    <color name="colorBackground">#FFFFFF</color> <!-- Clean White -->
+    <color name="colorSurface">#F0F0F0</color> <!-- Light Gray -->
+</resources>

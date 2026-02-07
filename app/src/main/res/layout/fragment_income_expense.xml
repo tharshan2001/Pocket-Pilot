@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="10dp"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="16dp">
+
+    <!-- Row: Balance & Monthly Budget -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <!-- Balance Block -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp">
+
+            <ImageView
+                android:id="@+id/balanceImageView"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:clipToOutline="true"
+                android:layout_gravity="center"
+                android:background="@drawable/black_rectangle" />
+
+            <ImageView
+                android:id="@+id/balanceIcon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="top|end"
+                android:layout_margin="8dp"
+                android:src="@drawable/baseline_add_24"
+                android:contentDescription="balance_icon_desc" />
+
+            <TextView
+                android:id="@+id/balanceTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Balance"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:fontFamily="sans-serif-medium"
+                android:textStyle="bold"
+                android:padding="8dp" />
+
+            <TextView
+                android:id="@+id/balanceValueTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:paddingTop="50dp"
+                android:paddingBottom="12dp"
+                android:textColor="@android:color/white"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </FrameLayout>
+
+        <!-- Monthly Budget Block -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp">
+
+            <ImageView
+                android:id="@+id/monthlyBudgetImageView"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:clipToOutline="true"
+                android:layout_gravity="center"
+                android:background="@drawable/black_rectangle" />
+
+            <ImageView
+                android:id="@+id/monthlyBudgetIcon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="top|end"
+                android:layout_margin="8dp"
+                android:src="@drawable/baseline_add_24"
+                android:contentDescription="monthly_budget_icon_desc" />
+
+            <TextView
+                android:id="@+id/monthlyBudgetTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Budget"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:fontFamily="sans-serif-medium"
+                android:textStyle="bold"
+                android:padding="8dp" />
+
+            <TextView
+                android:id="@+id/monthlyBudgetValueTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@android:color/white"
+                android:textSize="22sp"
+                android:gravity="center"
+                android:fontFamily="sans-serif-medium"
+                android:textStyle="bold"
+                android:paddingTop="50dp"
+                android:paddingBottom="12dp" />
+        </FrameLayout>
+    </LinearLayout>
+
+</LinearLayout>

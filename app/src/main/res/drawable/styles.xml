@@ -1,0 +1,6 @@
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <style android:name="RoundedInputLayout">
+        <item android:name="cornerFamily">rounded</item>
+        <item android:name="cornerSize">8dp</item>
+    </style>
+</resources>

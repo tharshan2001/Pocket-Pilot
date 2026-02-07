@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">PocketPilot</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="add_transaction">Add Transaction</string>
+    <string name="amount">Amount</string>
+    <string name="description">Description</string>
+    <string name="income">Income</string>
+    <string name="expense">Expense</string>
+    <string name="select_date">Select Date</string>
+    <string name="addtransaction">AddTransaction</string>
+    <string name="transactions">Transactions</string>
+    <string name="total_income_0">Total Income: $0</string>
+    <string name="total_expenses_0">Total Expenses: $0</string>
+    <string name="edit">Edit</string>
+    <string name="expense_icon_desc">expense_icon_desc</string>
+    <string name="welcome_back">Welcome back!</string>
+
+    <string-array name="transaction_categories">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Utilities</item>
+        <item>Entertainment</item>
+        <item>Shopping</item>
+    </string-array>
+</resources>

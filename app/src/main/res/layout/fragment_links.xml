@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="200dp"
+    android:gravity="center_vertical"
+    android:padding="20dp"
+    android:background="@color/colorPrimary"
+    tools:context=".LinksFragment">
+
+    <!-- Greeting TextView on top, aligned to start (left) -->
+    <TextView
+        android:id="@+id/welcomeTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:text="@string/welcome_back"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/text"
+        android:paddingTop="8dp"
+    android:paddingLeft="12dp"
+    android:paddingRight="12dp"
+    android:paddingBottom="12dp"
+    android:background="@drawable/underline_shape"
+    android:ellipsize="end"
+    android:maxLines="1"
+    android:fontFamily="sans-serif-medium" />
+
+
+
+    <!-- Horizontal layout for the 4 buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <!-- Button 1 -->
+        <Button
+            android:id="@+id/btnHome"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/transparent_button_with_border"
+            android:drawableLeft="@drawable/fi_home"
+            android:drawablePadding="8dp"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <!-- Button 2 -->
+        <Button
+            android:id="@+id/btnAddTransaction"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="10dp"
+            android:background="@drawable/transparent_button_with_border"
+            android:drawableLeft="@drawable/fi_trending_up"
+            android:drawablePadding="8dp"
+            android:drawableTint="#FFFFFF"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <!-- Button 3 -->
+        <Button
+            android:id="@+id/btnNotification"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/transparent_button_with_border"
+            android:drawableLeft="@drawable/analyze_svg"
+            android:drawablePadding="8dp"
+            android:drawableTint="#FFFFFF"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <!-- Button 4 -->
+        <Button
+            android:id="@+id/btnSetting"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/transparent_button_with_border"
+            android:drawableLeft="@drawable/fi_user"
+            android:drawablePadding="8dp"
+            android:drawableTint="#FFFFFF"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            tools:ignore="SpeakableTextPresentCheck" />
+    </LinearLayout>
+
+</LinearLayout>
